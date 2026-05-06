@@ -6,6 +6,10 @@
 
 Professional admin dashboard template based on React and Bootstrap 5 for analytics and management interfaces.
 
+<p align="center">
+  <img src="./src/assets/img/themesberg-logo.svg" alt="Volt dashboard brand" width="260" />
+</p>
+
 ## Language / Idioma
 - [English](#english)
 - [Portugues](#portugues)
